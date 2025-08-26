@@ -10,11 +10,9 @@
   "author": "kaflan, davert, mihaylukvv",
   "license": "ISC",
   "dependencies": {
-    "@testomatio/reporter": "latest",
     "axios": "^1.4.0",
     "check-tests": "^0.8.16",
-    "dotenv": "^16.3.1",
-    "playwright": "^1.36.0"
+    "dotenv": "^16.3.1"
   },
   "repository": {
     "type": "git",
@@ -28,6 +26,9 @@
   "devDependencies": {
     "@codeceptjs/configure": "^0.10.0",
     "@codeceptjs/ui": "^0.5.0",
-    "codeceptjs": "latest"
+    "@testomatio/reporter": "^2.3.0-beta.1-links",
+    "@wdio/allure-reporter": "^9.19.2",
+    "codeceptjs": "^3.7.4",
+    "playwright": "^1.54.1"
   }
 }
