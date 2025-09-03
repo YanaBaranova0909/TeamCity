@@ -58,6 +58,7 @@ Scenario('Mark all todos as completed @Tdb990209', async ({ I, TodosPage }) => {
 })
 
 Scenario('Clear completed todos @T5e498390', async ({ I, TodosPage }) => {
+
     I.say('Given I have some completed todos') 
     TodosPage.markAllAsCompleted()
   

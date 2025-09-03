@@ -9,7 +9,17 @@ Before(async ({ I, TodosPage }) => {
 /**
  * Happy Path tests
  */
+
+const { linkTest, label } = require('@testomatio/reporter');
+
 Scenario('Create a new todo item @T34dd71a6', async ({ I, TodosPage }) => {
+  linkTest('@Te814d05e', '@Tb9d4f8b0');
+
+  label('Automatable');
+  label('Notes', '10');
+  label('Severity','⚠️ Critical');
+  label('version', '1.5');
+
   console.log('console log message');
   testomatioLogger.info('testomatio info log message');
   I.say('Given I have an empty todo list')
@@ -23,7 +33,12 @@ Scenario('Create a new todo item @T34dd71a6', async ({ I, TodosPage }) => {
   I.saveScreenshot('create-todo-item.png')
 });
 
+const { linkJira } = require('@testomatio/reporter');
+
 Scenario('Create ouch another new todo item @Tc6a45af9', async ({ I, TodosPage }) => {
+
+  linkJira('KAN-7');
+
   I.say('Given I have an empty todo list')
 
   I.say('When I create a todo "foo"')

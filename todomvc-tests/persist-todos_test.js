@@ -15,7 +15,15 @@ Before(async ({ I, TodosPage }) => {
   I.saveScreenshot('initial-todos.png')
 })
 
+const { label } = require('@testomatio/reporter');
+
 Scenario('Todos survive a page refresh @step-06 @T0d9241eb', async ({ I, TodosPage }) => {
+
+  label('Automatable');
+  label('Notes', '6');
+  label('Severity','🔥 Major');
+  label('version', '1.0');
+
   I.say('And I marked the first as completed')
   await TodosPage.markNthAsCompleted(1)
 
