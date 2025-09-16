@@ -37,8 +37,6 @@ const { linkJira } = require('@testomatio/reporter');
 
 Scenario('Create ouch another new todo item @Tc6a45af9', async ({ I, TodosPage }) => {
 
-  linkJira('KAN-7');
-
   I.say('Given I have an empty todo list')
 
   I.say('When I create a todo "foo"')

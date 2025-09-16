@@ -4,12 +4,7 @@ const { setHeadlessWhen } = require('@codeceptjs/configure');
 
 setHeadlessWhen(process.env.HEADLESS);
 
-const tests = process.env.codecept_GROUP_TESTS === "quick"
-  ? [
-      './todomvc-tests/todo-mvc_test.js',
-      './todomvc-tests/my-link-test.js'
-    ]
-  : './{todomvc-tests,tests-usage-examples}/**/*.js';
+const tests = './{todomvc-tests,tests-usage-examples}/**/*.js';
     
 exports.config = {
   tests,

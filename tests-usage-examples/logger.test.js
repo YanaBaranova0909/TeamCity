@@ -6,11 +6,11 @@ logger;
 
 Feature('Logger @Sebd746ef');
 
-Scenario('Intercept console logs @Tebebb252', async () => {
+Scenario('Intercept console logs @Tecfe59c6', async () => {
   console.warn('This is warning message');
 });
 
-Scenario('Add own log message @T35d1887d', async () => {
+Scenario('Add own log message @Tf58cbc20', async () => {
   const someObject = {
     name: 'John',
     surname: 'Doe',

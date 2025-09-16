@@ -1,10 +1,17 @@
-const { linkTest } = require('@testomatio/reporter');
+const { label, linkJira, linkTest } = require('@testomatio/reporter');
 
-Feature('My Link Test');
+Feature('My Link Test @Sa02c6836');
 
-Scenario('my-link-test', async ({ TodosPage }) => {
+Scenario('my-link-test @T174c152c', async ({ TodosPage }) => {
 
-  linkTest('@Td9405a96', '@T6702cc41');
+  linkTest('@Td9405a96', '@T9e5894ce');
+  linkJira('KAN-7');
+  label('Type', 'Smoke');
+  label('Type', 'Regression');
+  label('number', '5', '6');
+  label('string', 'qa');
+  label('Automatable'); 
+
 
   console.log('Navigated to Todos page (mocked)');
   console.log('Entered todo: Initial Todo (mocked)');

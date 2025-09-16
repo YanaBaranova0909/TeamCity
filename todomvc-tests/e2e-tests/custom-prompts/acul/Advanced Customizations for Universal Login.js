@@ -1,4 +1,4 @@
-Feature('Advanced Customizations for Universal Login @login @smoke @critical @ui');
+Feature('Advanced Customizations for Universal Login @login @smoke @critical @ui @S951a736d');
 
 const { addAttachment } = require('@wdio/allure-reporter').default;
 
@@ -7,7 +7,7 @@ const longStep = async (I, description) => {
   await I.wait(0.712);
 };
 
-Scenario('Login with valid credentials @login @smoke @critical @ui', async ({ I }) => {
+Scenario('Login with valid credentials @login @smoke @critical @ui @T99ba0e62', async ({ I }) => {
   await longStep(I, 'Step 1: Open login page (mocked)');
   await longStep(I, 'Step 2: Fill in username');
   await longStep(I, 'Step 3: Fill in password');
@@ -38,7 +38,7 @@ Scenario('Login with valid credentials @login @smoke @critical @ui', async ({ I 
   await longStep(I, 'Test finished successfully');
 });
 
-Scenario('Failing test to show stacktrace @login @regression @critical', async ({ I }) => {
+Scenario('Failing test to show stacktrace @login @regression @critical @T76ef3c9d', async ({ I }) => {
   for (let i = 1; i <= 20; i++) {
     await longStep(I, `Step ${i}: mocked action`);
   }
